@@ -5,8 +5,6 @@
 - 🌱 I'm currently learning Software Architecture
 - 💬 Vibe coding side projects
 
-## 🌐 Socials
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/iamdylanngo) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/iamdylanngo)
 
 # 💻 Tech Stack
 
