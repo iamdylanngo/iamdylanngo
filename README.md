@@ -1,6 +1,6 @@
 ### Hi there, I'm Dylan Ngo 👋
 
-E-commerce platform lead based in Singapore 🇸🇬. I run the Salesforce commerce stack for a retail business and build side projects in Go and Next.js on weekends.
+E-commerce platform lead based in Singapore 🇸🇬. I run the Salesforce commerce stack for a retail business and build side projects in Go, Rust and Next.js on weekends.
 
 ## 💫 About Me
 
